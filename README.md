@@ -12,6 +12,15 @@
 
 新增独立的[2020—2025 年 U 本位合约研究资料](datasets/fanbao-usdm/README.md)：整理本人授权的去标识成交与费用流水，附处理代码、字段字典、完整性核对和扰动吸收/放大预注册草案。当前逐笔 CSV 仍为本地候选，数据许可待选择；代码和准备文档先公开。真实资料未进入合成评价器，不构成策略收益验证或因果发现。
 
+## 饭宝负结果元学习（独立研究 v0.1）
+
+新增可复现的研究预算元排序诊断：保留全部失败配置，固定 64 个合成种子训练、32 个种子评价，比较固定岭回归与原训练得分的等预算排序；冻结的核心引擎和前瞻状态未改。真实历史资料仍为 NOT_RUN，未将私人逐笔成交或费用流水作为训练标签。见[协议](docs/research/fanbao-negative-meta-protocol.md)、[合成结果及复现](docs/research/fanbao-negative-meta-report.md)、[完整审计机器输出](artifacts/fanbao-meta-report.json)。
+
+```sh
+node src/fanbao-meta-cli.mjs > /tmp/fanbao-meta-report.json
+node --input-type=module -e "import {publicRealEvidenceReadiness} from './src/negative-meta-readiness.mjs'; console.log(publicRealEvidenceReadiness())"
+```
+
 ## 来源删减检查
 
 **删掉这条消息，你的投资结论还成立吗？** 默认入口现在用纯合成公司与资料演示：人工确认命题、指标、期限与否证条件，再切换公开/全部合成来源，或删除某来源及同源转载。输出成立、不成立或未知，解释变化，并保留每条资料的阶段、首次可得时间、版本、排除原因与 hash。

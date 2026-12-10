@@ -66,5 +66,13 @@
   "datasets/fanbao-usdm/FIELDS.md",
   "datasets/fanbao-usdm/LICENSE-DATA.md",
   "datasets/fanbao-usdm/README.md",
-  "datasets/fanbao-usdm/VALIDATION.md"
+  "datasets/fanbao-usdm/VALIDATION.md",
+  "src/fanbao-meta.mjs",
+  "src/fanbao-meta-cli.mjs",
+  "src/negative-meta-readiness.mjs",
+  "tests/fanbao-meta.test.mjs",
+  "tests/negative-meta-readiness.test.mjs",
+  "docs/research/fanbao-negative-meta-protocol.md",
+  "docs/research/fanbao-negative-meta-report.md",
+  "artifacts/fanbao-meta-report.json"
 ]
